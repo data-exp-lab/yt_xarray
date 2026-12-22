@@ -100,7 +100,7 @@ def _signature_array(phi: npt.NDArray[Any], dim: int) -> npt.NDArray[Any]:
     else:
         raise NotImplementedError("Signature array only implemented in 2d, 3d.")
     assert sig_array.size == phi.shape[dim]
-    return sig_array
+    return np.asarray(sig_array)
 
 
 def _find_grid_division_coord_1d(
